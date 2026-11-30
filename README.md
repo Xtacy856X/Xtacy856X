@@ -1,7 +1,7 @@
 <img src="banner.svg" alt="Rest In Bit" width="100%">
 
 <h4 align="center">Patches in <a href="https://github.com/anomalyco/opencode">opencode</a>, <a href="https://github.com/nyx-space/hifitime">hifitime</a> and the <a href="https://github.com/ps5-payload-dev/sdk">PS5 payload SDK</a></h4>
-<h4 align="center">Merged so far: <a href="https://github.com/nyx-space/hifitime/pull/530">saturation in Duration arithmetic</a> and <a href="https://github.com/ps5-payload-dev/sdk/pull/79">a missing include that broke PS5 SDK builds on clang</a></h4>
+<h4 align="center">Merged upstream: <a href="https://github.com/nyx-space/hifitime/pull/530">saturation in Duration arithmetic</a>, <a href="https://github.com/nyx-space/hifitime/pull/535">duplicated time scale epochs</a>, <a href="https://github.com/ps5-payload-dev/sdk/pull/79">a missing include that broke PS5 SDK builds on clang</a>, and <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS/pull/1790">unit tests for 3D Tiles feature tables</a></h4>
 <h4 align="center">Debugging <a href="https://github.com/Xtacy856X/Daedalus">Daedalus</a>, a Rust workspace manager for humans and AI agents</h4>
 
 <p align="center">
@@ -11,6 +11,16 @@
 </p>
 
 ---
+
+## The ledger
+
+<p align="center">
+  <a href="https://github.com/Xtacy856X?tab=repositories">
+    <img width="100%" src="ledger.svg" alt="The ledger: pull requests merged upstream" />
+  </a>
+</p>
+
+<p align="center"><sub>Four of thirty-seven landed so far. The rest are still sitting in someone else's review queue.</sub></p>
 
 ## Github stats and activity
 
@@ -49,7 +59,7 @@
 <p align="center">
   <a href="https://github.com/Xtacy856X"><img src="https://img.shields.io/badge/GitHub-Xtacy856X-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://secondopianostudio.itch.io/"><img src="https://img.shields.io/badge/itch.io-Second%20Piano%20Studio-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"></a>
-  <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="https://img.shields.io/badge/PRs%20merged%20and%20open-11-2ea043?style=for-the-badge&logo=git&logoColor=white" alt="pull requests"></a>
+  <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="https://img.shields.io/badge/PRs%20merged%20and%20open-26-2ea043?style=for-the-badge&logo=git&logoColor=white" alt="pull requests"></a>
 </p>
 
 <br/>
@@ -64,6 +74,7 @@
 | [opencode](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3AXtacy856X) | Event stream stalls, model catalog races, Homebrew update verification | TypeScript |
 | [developers-italia-api](https://github.com/italia/developers-italia-api/pull/474) | Token handling moved from an abandoned module to aidanwoods.dev/go-paseto | Go |
 | [ps5-payload-dev/sdk](https://github.com/ps5-payload-dev/sdk/pull/79) | Include tree fixes for payload builds | C |
+| [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS/pull/1790) | Unit tests for FeatureTable and BatchTable parsing | JavaScript |
 | [PS5 14.10 jailbreak research](https://github.com/Xtacy856X/PS5-14.10-Jailbreak-Research) | WebKit notes and test harnesses for firmware 14.10 | JavaScript |
 
 ## Tools and technologies
