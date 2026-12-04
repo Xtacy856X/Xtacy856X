@@ -57,9 +57,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Xtacy856X"><img src="badge-github.svg" alt="GitHub"></a>
-  <a href="https://secondopianostudio.itch.io/"><img src="badge-itch.svg" alt="itch.io"></a>
-  <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="badge-prs.svg" alt="pull requests"></a>
+  <a href="https://github.com/Xtacy856X"><img src="badge-github-fire.svg" alt="GitHub"></a>
+  <a href="https://secondopianostudio.itch.io/"><img src="badge-itch-fire.svg" alt="itch.io"></a>
+  <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="badge-prs-fire.svg" alt="pull requests"></a>
 </p>
 
 <br/>
