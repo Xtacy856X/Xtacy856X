@@ -56,17 +56,11 @@
   <a href="https://github.com/Xtacy856X"><img src="https://readme-typing-svg.demolab.com/?lines=Rust%2C+TypeScript%2C+Go%2C+C;PS5+homebrew+and+firmware;fixing+the+boring+bugs+that+matter&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
 </p>
 
-<div align="center">
-  <table align="center">
-    <tr>
-      <td>
-        <a href="https://github.com/Xtacy856X"><img src="https://img.shields.io/badge/GitHub-Xtacy856X-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-        <a href="https://secondopianostudio.itch.io/"><img src="https://img.shields.io/badge/itch.io-Second%20Piano%20Studio-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"></a>
-        <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="https://img.shields.io/badge/PRs%20merged%20and%20open-26-2ea043?style=for-the-badge&logo=git&logoColor=white" alt="pull requests"></a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/Xtacy856X"><img src="badge-github.svg" alt="GitHub"></a>
+  <a href="https://secondopianostudio.itch.io/"><img src="badge-itch.svg" alt="itch.io"></a>
+  <a href="https://github.com/nyx-space/hifitime/pulls?q=is%3Apr+author%3AXtacy856X"><img src="badge-prs.svg" alt="pull requests"></a>
+</p>
 
 <br/>
 
