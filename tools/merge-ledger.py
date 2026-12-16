@@ -64,6 +64,8 @@ def build() -> str:
     files = sum(p["files"] for p in prs)
     first = day(prs[0]["merged_at"])
     as_of = day(data["as_of"])
+    extra = (len(prs) - 4) * 93
+    height = 522 + extra
 
     keepers: dict[str, int] = {}
     for p in prs:
@@ -129,22 +131,22 @@ def build() -> str:
         if state == "merged":
             delay = f' style="animation-delay:{landed * 0.8:.1f}s"' if landed else ""
             cells.append(
-                f'<rect class="lit" x="{x:.1f}" y="452" width="{cell}" height="{cell}" rx="3" '
+                f'<rect class="lit" x="{x:.1f}" y="{452 + extra}" width="{cell}" height="{cell}" rx="3" '
                 f'fill="{CYAN}" stroke="#8bf3ff" stroke-width="0.8"{delay}/>'
             )
             landed += 1
         elif state == "open":
             cells.append(
-                f'<rect x="{x:.1f}" y="452" width="{cell}" height="{cell}" rx="3" '
+                f'<rect x="{x:.1f}" y="{452 + extra}" width="{cell}" height="{cell}" rx="3" '
                 f'fill="#131c25" stroke="#26343f" stroke-width="1"/>'
             )
         else:
             cells.append(
-                f'<rect x="{x:.1f}" y="452" width="{cell}" height="{cell}" rx="3" '
+                f'<rect x="{x:.1f}" y="{452 + extra}" width="{cell}" height="{cell}" rx="3" '
                 f'fill="#0e151c" stroke="#2b1c22" stroke-width="1"/>'
             )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="522" viewBox="0 0 1000 522"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}"
      role="img" aria-labelledby="ledgerTitle ledgerDesc">
   <title id="ledgerTitle">The ledger: pull requests merged upstream</title>
   <desc id="ledgerDesc">{len(prs)} merged pull requests in {counts['repos']} repositories,
@@ -178,8 +180,8 @@ def build() -> str:
     </style>
   </defs>
 
-  <rect width="1000" height="522" fill="url(#sky)"/>
-  <rect width="1000" height="522" fill="url(#mesh)" opacity="0.55"/>
+  <rect width="1000" height="{height}" fill="url(#sky)"/>
+  <rect width="1000" height="{height}" fill="url(#mesh)" opacity="0.55"/>
   <ellipse class="halo" cx="182" cy="180" rx="230" ry="150" fill="url(#halo)"/>
 
   <g font-family="{MONO}">
@@ -192,7 +194,7 @@ def build() -> str:
     <path d="M32 46H968" stroke="{LINE}" stroke-width="1"/>
   </g>
 
-  <rect x="32" y="62" width="300" height="359" rx="14" fill="{PANEL}" stroke="{LINE}"/>
+  <rect x="32" y="62" width="300" height="{359 + extra}" rx="14" fill="{PANEL}" stroke="{LINE}"/>
   <text x="182" y="172" text-anchor="middle" font-family="{MONO}" font-size="108"
         font-weight="700" fill="url(#figures)">{len(prs):02d}</text>
   <text x="182" y="210" text-anchor="middle" font-family="{MONO}" font-size="10.5"
@@ -200,22 +202,22 @@ def build() -> str:
   <path d="M62 232H302" stroke="{LINE}" stroke-width="1"/>
   <g font-family="{MONO}">{''.join(rows)}
   </g>
-  <text x="182" y="402" text-anchor="middle" font-family="{MONO}" font-size="10.5"
+  <text x="182" y="{402 + extra}" text-anchor="middle" font-family="{MONO}" font-size="10.5"
         fill="{DIM}">first merge {first}</text>
 {''.join(tiles)}
 
   <g font-family="{MONO}" font-size="10" letter-spacing="2.8" fill="{DIM}">
-    <text x="32" y="440">EVERY PULL REQUEST, IN ORDER</text>
-    <text x="968" y="440" text-anchor="end">{counts['opened']} OPENED / {len(prs)} LANDED</text>
+    <text x="32" y="{440 + extra}">EVERY PULL REQUEST, IN ORDER</text>
+    <text x="968" y="{440 + extra}" text-anchor="end">{counts['opened']} OPENED / {len(prs)} LANDED</text>
   </g>
 {''.join(cells)}
 
   <g font-family="{MONO}" font-size="11.5">
-    <path d="M32 486H968" stroke="{LINE}" stroke-width="1"/>
-    <text x="32" y="506" fill="{MUTED}"><tspan fill="{GREEN}">+{added}</tspan><tspan
+    <path d="M32 {486 + extra}H968" stroke="{LINE}" stroke-width="1"/>
+    <text x="32" y="{506 + extra}" fill="{MUTED}"><tspan fill="{GREEN}">+{added}</tspan><tspan
       fill="{DIM}"> insertions  </tspan><tspan fill="{RED}">\u2212{removed}</tspan><tspan
       fill="{DIM}"> deletions  {files} files</tspan></text>
-    <text x="968" y="506" text-anchor="end" fill="{DIM}">merged by {escape(merged_by)}</text>
+    <text x="968" y="{506 + extra}" text-anchor="end" fill="{DIM}">merged by {escape(merged_by)}</text>
   </g>
 </svg>
 """

@@ -20,7 +20,7 @@
   </a>
 </p>
 
-<p align="center"><sub>Four of thirty-seven landed so far. The rest are still sitting in someone else's review queue.</sub></p>
+<p align="center"><sub>Seven of thirty-nine landed so far. The rest are still sitting in someone else's review queue.</sub></p>
 
 ## Github stats and activity
 
